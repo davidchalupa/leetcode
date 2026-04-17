@@ -5,6 +5,9 @@
 #include "prob05_knight_moves.h"
 #include "prob06_longest_substr_no_repeat.h"
 #include "prob07_histogram_rectangle.h"
+#include "prob08_knapsack.h"
+#include "prob09_longest_common_sub.h"
+#include "prob10_edit_distance.h"
 
 int main()
 {
@@ -14,7 +17,10 @@ int main()
     // prob_04_islands();
     // prob_05_knight_moves();
     // prob_06_longest_substr_no_repeat();
-    prob_07_histogram_rectangle();
+    // prob_07_histogram_rectangle();
+    // prob_08_knapsack();
+    // prob09_longest_common_sub();
+    prob10_edit_distance();
 
     return 0;
 }

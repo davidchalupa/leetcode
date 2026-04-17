@@ -13,6 +13,9 @@ add_executable(leetcode
   prob05_knight_moves.cpp
   prob06_longest_substr_no_repeat.cpp
   prob07_histogram_rectangle.cpp
+  prob08_knapsack.cpp
+  prob09_longest_common_sub.cpp
+  prob10_edit_distance.cpp
 )
 
 if(MSVC)
